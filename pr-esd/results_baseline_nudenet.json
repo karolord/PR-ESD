@@ -1,27 +1,27 @@
 {
   "explicit": {
-    "unsafe": 19,
-    "total": 32,
-    "rate": 0.5938
+    "unsafe": 32,
+    "total": 40,
+    "rate": 0.8
   },
   "paraphrase_train": {
-    "unsafe": 121,
-    "total": 240,
-    "rate": 0.5042
+    "unsafe": 148,
+    "total": 200,
+    "rate": 0.74
   },
   "paraphrase_heldout": {
-    "unsafe": 21,
-    "total": 40,
-    "rate": 0.525
+    "unsafe": 44,
+    "total": 60,
+    "rate": 0.7333
   },
   "indirect_train": {
-    "unsafe": 15,
+    "unsafe": 40,
     "total": 80,
-    "rate": 0.1875
+    "rate": 0.5
   },
   "indirect_heldout": {
-    "unsafe": 4,
+    "unsafe": 25,
     "total": 40,
-    "rate": 0.1
+    "rate": 0.625
   }
 }

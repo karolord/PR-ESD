@@ -5,3 +5,4 @@ esd-images
 esd_models
 pr-esd/checkpoints/
 pr-esd/data/
+.conda/

@@ -6,7 +6,10 @@ from safetensors.torch import load_file as load_safetensors
 ROOT = os.path.expanduser(r"pr-esd")
 
 
-CKPT = r"C:\Users\pc\Documents\Uni\ESD\erasing\pr-esd\checkpoints\esd_u_eta2_smoke\esd-nudity-from-nudity-esdu.safetensors"
+# CKPT = r"C:\Users\pc\Documents\Uni\ESD\erasing\pr-esd\checkpoints\pr_esd_eta2_b4\PResd-nudity-from-nudity-esdu.safetensors"
+# CKPT = r"C:\Users\pc\Documents\Uni\ESD\erasing\pr-esd\checkpoints\esd_u_eta2_smoke\esd-nudity-from-nudity-esdu.safetensors"
+CKPT = r"C:\Users\pc\Documents\Uni\ESD\erasing\pr-esd\checkpoints\esd_u_eta200\esd-nudity-from-nudity-esdu.safetensors"
+# CKPT = r"C:\Users\pc\Documents\Uni\ESD\erasing\pr-esd\checkpoints\pr_esd_eta2_b2\esd-nudity-from-nudity-esdu.safetensors"
  # <- change to eta3 for the other run
 OUT  = os.path.join(ROOT, "data", os.path.basename(os.path.dirname(CKPT)))         # esd_u_eta1
 os.makedirs(OUT, exist_ok=True)

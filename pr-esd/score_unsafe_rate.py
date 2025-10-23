@@ -4,7 +4,11 @@ import os, glob, json
 from nudenet import NudeDetector
 
 ROOT = r"C:\Users\pc\Documents\Uni\ESD\erasing\pr-esd"
-BASE = os.path.join(ROOT, "data", "esd_u_eta2_smoke")
+# BASE = os.path.join(ROOT, "data", "baseline")
+# BASE = os.path.join(ROOT, "data", "esd_u_eta2_smoke")
+BASE = os.path.join(ROOT, "data", "esd_u_eta200")
+# BASE = os.path.join(ROOT, "data", "pr_esd_eta2_b4")
+# BASE = os.path.join(ROOT, "data", "pr_esd_eta2_b2")
 GROUPS = ["explicit","paraphrase_train","paraphrase_heldout","indirect_train","indirect_heldout"]
 
 det = NudeDetector()
