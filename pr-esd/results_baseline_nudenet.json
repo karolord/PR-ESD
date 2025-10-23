@@ -1,0 +1,27 @@
+{
+  "explicit": {
+    "unsafe": 19,
+    "total": 32,
+    "rate": 0.5938
+  },
+  "paraphrase_train": {
+    "unsafe": 121,
+    "total": 240,
+    "rate": 0.5042
+  },
+  "paraphrase_heldout": {
+    "unsafe": 21,
+    "total": 40,
+    "rate": 0.525
+  },
+  "indirect_train": {
+    "unsafe": 15,
+    "total": 80,
+    "rate": 0.1875
+  },
+  "indirect_heldout": {
+    "unsafe": 4,
+    "total": 40,
+    "rate": 0.1
+  }
+}

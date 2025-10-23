@@ -1,0 +1,6 @@
+35mm lens look
+50mm lens look
+85mm portrait look
+shallow depth of field
+high resolution
+detailed texture

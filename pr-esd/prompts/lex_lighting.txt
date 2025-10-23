@@ -1,0 +1,10 @@
+soft daylight
+diffused window light
+rim lighting
+Rembrandt lighting
+softbox key light
+single key light
+even soft light
+moody low-key lighting
+bright high-key lighting
+warm golden hour light

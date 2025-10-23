@@ -3,3 +3,5 @@ __pycache__
 esd-models
 esd-images
 esd_models
+pr-esd/checkpoints/
+pr-esd/data/
